@@ -5,5 +5,5 @@ En aquest treball, realitzat per A. Lavado com a alumne de Màster en Data Scien
 * Un arxiu Readme.md que aporta una petita introducció de en què consisteix aquest treball així com el resultat que s'aporta, amb la descripció de les seves variables.
 * Un fitxer .csv com a mostra del dataset que es pot obtenir a l'executar el codi font.
 * Un document .pdf amb les respostes a les preguntes plantejades a la pràctica de l'assignatura.
-* Una carpeta **codi** que contè un arxiu .py amb el codi dissenyat en llenguatge Python.
+* Una carpeta _**codi**_ que contè un arxiu .py amb el codi dissenyat en llenguatge Python.
  
